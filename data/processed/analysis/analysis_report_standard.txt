@@ -1,0 +1,95 @@
+================================================================================
+DRUG EDUCATION TUTOR - DATA ANALYSIS REPORT
+================================================================================
+
+PROCESSING METHOD
+----------------------------------------
+Using standard spaCy lemmatization
+
+1. FILE COUNTS
+----------------------------------------
+PDF markdown files: 71
+Transcript markdown files: 31
+Total files: 102
+
+2. PDF FILES ANALYSIS
+----------------------------------------
+Number of PDF documents: 71
+Total words: 384,113
+Total sentences: 18,914
+Total lemmas (after stop word removal): 208,122
+Vocabulary size (unique lemmas): 11,371
+
+PDF Word Count Statistics:
+  Mean: 5410.0
+  Median: 631.0
+  Min: 196
+  Max: 71321
+
+Top 10 Most Common Lemmas in PDFs:
+  drug: 4067
+  substance: 2613
+  use: 2213
+  dea: 1968
+  control: 1733
+  cfr: 1253
+  include: 1175
+  health: 1101
+  image: 974
+  prescription: 953
+
+3. TRANSCRIPT FILES ANALYSIS
+----------------------------------------
+Number of transcript documents: 31
+Total words: 222,550
+Total sentences: 3,579
+Total lemmas (after stop word removal): 87,243
+Vocabulary size (unique lemmas): 5,896
+
+Transcript Word Count Statistics:
+  Mean: 7179.0
+  Median: 7381.0
+  Min: 1622
+  Max: 11630
+
+Top 10 Most Common Lemmas in Transcripts:
+  um: 4137
+  know: 3537
+  uh: 2089
+  think: 1389
+  like: 1307
+  student: 1034
+  go: 888
+  right: 872
+  work: 832
+  prevention: 786
+
+4. COMBINED ANALYSIS (PDFs + Transcripts)
+----------------------------------------
+Total documents: 102
+Total words: 606,663
+Total sentences: 22,493
+Total lemmas (after stop word removal): 295,365
+Overall vocabulary size (unique lemmas): 13,600
+
+Overall Word Count Statistics:
+  Mean: 5947.7
+  Median: 883.0
+  Min: 196
+  Max: 71321
+
+Top 10 Most Common Lemmas Overall:
+  drug: 4630
+  um: 4137
+  know: 3835
+  substance: 2874
+  use: 2608
+  dea: 2246
+  uh: 2089
+  control: 1762
+  like: 1609
+  prevention: 1583
+
+================================================================================
+END OF REPORT
+================================================================================
