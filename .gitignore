@@ -1,0 +1,49 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.zip
+*.test
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+.idea/
+.vscode/
+.cursorrules
+.cursor/    
+.codacy/
+.vincent/
+.vincent/mcp.json
+
+
+# env file
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.coverage
+.coverage.*
+.coverage.xml
+.coverage.json
+.coverage.yaml
+.coverage.yml
+.coverage.html
+.coverage.json.gz
+.coverage.json.bz2
+.coverage.json.xz
+.coverage.json.lzma
+.coverage.json.zstd
+
+#Ignore cursor AI rules
+.cursor/rules/codacy.mdc
+
+# Ignore chromedriver
+chromedriver-linux64/
+__pycache__/
+drug_edu_tutor/drug_edu_tutor/data_scraping/__pycache__
+
+# RAG app: local vector index and chat history (rebuild with `uv run build-index`)
+data/vector_store/
+data/app_state/
